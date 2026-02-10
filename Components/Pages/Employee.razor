@@ -1,0 +1,110 @@
+﻿@page "/Employee"
+@using BPASPTemplateNC8V2.BO
+@using Syncfusion.Blazor.Buttons
+@using Syncfusion.Blazor.Calendars
+@using Syncfusion.Blazor.DropDowns
+@using Syncfusion.Blazor.Grids
+@using Syncfusion.Blazor.Inputs
+@using Syncfusion.Blazor.Popups
+@layout MainLayout
+
+<div class="container-fluid mybasecanvas">
+    <div class="row">
+        <div class="col-md-12">
+            <div class="frmbaseContainer02">
+                <div class="frmbaseContainer02-header">
+                    <div class="row">
+                        <div class="col-md-12 text-end">
+                            Employee
+                        </div>
+                    </div>
+                </div>
+
+                <div class="frmbaseContainer02-body">
+                    <div class="row">
+                        <div class="col-md-12">
+                            <div class="row">
+                                @* Button - Add & Edit *@
+                                <div class="col-md-6">
+                                    <SfButton CssClass="e-flat" IconCss="e-icons e-plus-icon" IsPrimary="true" Content="Add " @onclick="@(e => DivClick("DataEntry"))"></SfButton>
+                                    <SfButton CssClass="e-flat" IconCss="e-icons e-edit-icon" IsPrimary="true" Content="Edit" @onclick="@(e => DivClick("SearchTab"))"></SfButton>
+                                </div>
+                                @* Button - Panel Close *@
+                                <div class="col-sm-6 col-md-6 text-end">
+                                    <SfButton CssClass="e-small e-round e-danger" OnClick="closeTab">X</SfButton>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="frmContent">
+                        @* Form - Add Employee *@
+                        <div id="EMPLOYEE_ENTRY" hidden="@isHiddenAddOrEditEmployeeForm" class="col-md-12">
+                            <div class="row">
+                                @* 1. Field - System ID *@
+                                <div class="col-md-2 col-sm-2">
+                                    System ID
+                                    <SfTextBox @bind-Value="@employeeEntity.sysId"></SfTextBox>
+                                </div>
+                                @* 2. Field - Employee Name *@
+                                <div class="col-md-2 col-sm-2">
+                                    Employee Name
+                                    <SfTextBox @bind-Value="@employeeEntity.empName"></SfTextBox>
+                                </div>
+                                @* 3. Field - Date of Joining *@
+                                <div class="col-md-2 col-sm-2">
+                                    Date of Joining
+                                    <SfDatePicker TValue="DateTime?" @bind-Value="@employeeEntity.doj"></SfDatePicker>
+                                </div>
+                                @* 4. Field - Salary *@
+                                <div class="col-md-2 col-sm-2">
+                                    Salary
+                                    <SfNumericTextBox TValue="decimal" @bind-Value="@employeeEntity.salary" Format="C2" Placeholder="Enter salary"></SfNumericTextBox>
+                                </div>
+                                @* 5. Field - Department *@
+                                <div class="col-md-2 col-sm-2">
+                                    Department
+                                    <SfTextBox @bind-Value="@employeeEntity.department"></SfTextBox>
+                                </div>
+                                @* 6. Field - Employee Picture *@
+                                <div class="col-md-4">
+                                    Employee Picture
+                                    @* <SfUploader AutoUpload="true" OnChange="OnFileUpload"></SfUploader> *@
+                                    <SfUploader AutoUpload="true">
+                                        <UploaderEvents ValueChange="OnFileUpload"></UploaderEvents>
+                                    </SfUploader>
+
+
+                                </div>
+
+                                @* Buttons - Add & Cancel *@
+                                <div class="col-md-4 col-sm-4">
+                                    <br />
+                                    <SfButton IsPrimary="true" Content="@btnCreateOrSaveEmployee" @onclick="() => btnSaveEmployee_Click()"></SfButton>
+                                    <SfButton IsPrimary="true" Content="@btnCancelAddOrSaveEmployee" @onclick="() => btnCancelEmployee_Click()"></SfButton>
+                                </div>
+                            </div>
+                            <br />
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="target">
+    <SfDialog Target="#target" Width="40%" IsModal="true" @bind-Visible="@isVisibleDialogBox">
+        <DialogTemplates>
+            <Header>
+                <div class="@dialogHeaderClass">
+                    @dialogHeader
+                </div>
+            </Header>
+            <Content> @dialogBody </Content>
+        </DialogTemplates>
+        <DialogButtons>
+            <DialogButton Content="Yes" hidden="@isVisibleConfirmationBtn" />
+            <DialogButton Content="@btnMessageOk" OnClick="@CloseDialog_Click" />
+        </DialogButtons>
+    </SfDialog>
+</div>

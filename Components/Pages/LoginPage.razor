@@ -1,0 +1,88 @@
+﻿@page "/loginPage"
+@using Syncfusion.Blazor.Buttons
+@using Syncfusion.Blazor.Notifications
+@using Syncfusion.Blazor.Popups
+@layout LoginLayout
+
+<div id="canvas" class="container-fluid mybasecanvas">
+    <div class="row">
+        <div class="col-md-6">
+            <div id="ablock">
+                <div class="login-form-leftpicContainer LeftContainer-image2">
+                    <img src="Picture/Login1.png" />
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div id="bblock">
+                <div class="row">
+                    <div class="col-md-3"></div>
+
+                    <div class="col-md-6">
+                        <div class="login-form">
+                            <div class="login-form-header">
+                                Log-In
+                            </div>
+                            <div class="login-form-body">
+                                <EditForm Model="Login" OnValidSubmit="ControlLogIn">
+                                    <DataAnnotationsValidator />
+                                    <div class="row">
+                                        <div class="col-12">
+                                            <label for="UserID">User Id :</label>
+                                            <InputText id="UserID" class="form form-control" @bind-Value="Login.UserID" />
+                                            <ValidationMessage For="@(() => Login.UserID)"></ValidationMessage>
+                                        </div>
+                                        <div class="col-12">
+                                            <label for="password">Password :</label>
+                                            <InputText id="password" type="password" class="form form-control" @bind-Value="Login.Password" />
+                                            <ValidationMessage For="@(() => Login.Password)"></ValidationMessage>
+                                        </div>
+                                        <div class="col-12">
+                                            <label for="siteid">SITEID :</label>
+                                            <InputSelect id="siteid" class="form form-control" @bind-Value="Login.SITEID">
+                                                <option value=""></option>
+                                                @foreach (var option in SiteIDList)
+                                                {
+                                                    <option value="@option.SITEID">@option.SITEID</option>
+                                                }
+                                            </InputSelect>
+                                            <ValidationMessage For="@(() => Login.SITEID)"></ValidationMessage>
+                                        </div>
+                                        <div class="col-12">
+                                            <br />
+                                            <button id="btnCreateCust" class="btn btn-primary" type="submit">Login</button>
+                                        </div>
+                                    </div>
+                                </EditForm>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-3"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="target">
+    <SfDialog Target="#target" Width="60%" IsModal="true" @bind-Visible="@IsVisibleDialog">
+        <DialogTemplates>
+            <Header>
+                <div class="@DialogHeaderClass">
+                    @DialogHeader
+                </div>
+            </Header>
+            <Content> @DialogBody </Content>
+        </DialogTemplates>
+        <DialogButtons>
+            <DialogButton Content="Yes" hidden="@IsVisibleConfirmationBtn" OnClick="@CloseDialog" />
+            <DialogButton Content="OK" OnClick="@CloseDialog" />
+        </DialogButtons>
+    </SfDialog>
+</div>
+
+
+
+

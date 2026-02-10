@@ -1,0 +1,131 @@
+﻿
+/*Syncfusion dialog box*/
+.ok-header {
+    background-color: #e0f7fa; /* Light blue */
+    color: #00796b; /* Darker blue-green */
+    font-weight: bold;
+    padding: 10px;
+}
+
+.error-header {
+    background-color: #ffebee; /* Light red */
+    color: #d32f2f; /* Dark red */
+    font-weight: bold;
+    padding: 10px;
+}
+
+.confirmation-header {
+    background-color: #FFFFCC; /* Light red */
+    color: #555544; /* Dark red */
+    font-weight: bold;
+    padding: 10px;
+}
+
+.e-dialog .e-dlg-header-content {
+    padding: 0px;
+}
+
+/*Treeview font*/
+.e-treeview .e-list-text {
+    font-size: 12pt;
+    /* color: #2485FF !important; */
+}
+
+.e-treeview .e-list-item.e-active > .e-fullrow {
+    background-color: #808080 !important;
+}
+
+.e-play-icon::before {
+    content: '\e324';
+}
+
+/*Syncfustion Grid*/
+.e-grid .e-gridheader .e-headercell {
+    background-color: #2468D5;
+    color: white;
+}
+
+    .e-grid .e-gridheader .e-headercell.cstmSfGridHeader {
+        background-color: #2468D5;
+        color: white;
+    }
+
+/* Plus */
+.e-plus-icon::before {
+    content: '\e768';
+}
+
+/* Edit */
+.e-edit-icon::before {
+    content: '\e730';
+}
+
+/* Book-pen */
+.e-transaction-icon::before {
+    content: '\e80b';
+}
+
+/* periodical update / calender  */
+.e-periodical-up-icon::before {
+    content: '\e81f';
+}
+
+/* database */
+.e-db-icon::before {
+    content: '\e835';
+}
+
+/* eye */
+.e-repo-views-icon::before {
+    content: '\e7de';
+}
+
+/* web-browse */
+.e-brows-icon::before {
+    content: '\e804';
+}
+
+/* circle-info */
+.e-about-icon::before {
+    content: '\e800';
+}
+
+/* Refresh */
+.e-refresh-icon::before {
+    content: '\e89b';
+}
+
+/* Note */
+.e-notes-icon::before {
+    content: '\e76d';
+}
+
+/* delete */
+.e-delete-icon::before {
+    content: '\e820';
+}
+
+/* release */
+.e-release-icon::before {
+    content: '\e8be';
+}
+
+/* note-code */
+.e-update-icon::before {
+    content: '\e90f';
+}
+
+/* setting */
+.e-settings-icon::before {
+    content: '\e751';
+}
+
+/* exit/import */
+.e-exit-icon::before {
+    content: '\e910';
+}
+
+/* drag-and-drop */
+.e-multiline-icon::before {
+    content: '\e736';
+}

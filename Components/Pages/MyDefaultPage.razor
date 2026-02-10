@@ -1,0 +1,50 @@
+﻿@page "/"
+@layout LoginLayout
+
+<div id="canvas" class="container body-content mybasecanvas">
+    <div class="row" style="padding-top: 35px;">
+        <div class="col-md-9">
+            <div id="picblock" class="login-form-lefBase">
+                <div class="login-form-leftpicContainer LeftContainer-image">
+                    <img src="Picture/A003.png" />
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="login-form-rightContainer">
+                <div class="row">
+                    <div class="col-md-12 my-opacity-min myCard" style="background-color: white; margin-left: 5px; margin-right: 5px;">
+                        <div style="text-align: left; font-weight:bold">
+                            <img style="vertical-align: middle; height: 60px; width: 60px;" type="submit" @onclick="Login_Click" src="Picture/UserLogin.png" alt="Admin Acc">
+                            &nbsp; &nbsp;
+                            Application Login
+                        </div>
+                    </div>
+                </div>
+                <div class="row" style="padding-top: 10px;">
+                </div>
+                <div class="row">
+                    <div class="col-md-12 my-opacity-min myCard" style="background-color: white; margin-left: 5px; margin-right: 5px;">
+                        <div style="text-align: left; font-weight:bold ">
+                            <img style="vertical-align: middle; height: 60px; width: 60px;" type="submit" @onclick="LoginReset_Click" src="Picture/MangAccount.png" alt="Admin Acc">
+                            &nbsp; &nbsp;
+                            Manage account
+                        </div>
+                    </div>
+                </div>
+                <div class="row" style="padding-top: 10px;">
+                </div>
+                <div class="row">
+                    <div class="col-md-12 my-opacity-min myCard" style="background-color: white; margin-left: 5px; margin-right: 5px;">
+                        <div style="text-align: left; font-weight:bold">
+                            <img style="vertical-align: middle; height: 60px; width: 60px;" src="Picture/AdmLogin.png" alt="Admin Acc">
+                            &nbsp; &nbsp;
+                            Administrator login
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+

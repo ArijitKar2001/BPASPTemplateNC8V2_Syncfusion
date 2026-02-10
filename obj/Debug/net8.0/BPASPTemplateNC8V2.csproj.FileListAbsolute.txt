@@ -1,0 +1,349 @@
+C:\MouDev\BPASPTemplateNC8V2\bin\Debug\net8.0\appsettings.Development.json
+C:\MouDev\BPASPTemplateNC8V2\bin\Debug\net8.0\appsettings.json
+C:\MouDev\BPASPTemplateNC8V2\bin\Debug\net8.0\BPASPTemplateNC8V2.staticwebassets.runtime.json
+C:\MouDev\BPASPTemplateNC8V2\bin\Debug\net8.0\BPASPTemplateNC8V2.exe
+C:\MouDev\BPASPTemplateNC8V2\bin\Debug\net8.0\BPASPTemplateNC8V2.deps.json
+C:\MouDev\BPASPTemplateNC8V2\bin\Debug\net8.0\BPASPTemplateNC8V2.runtimeconfig.json
+C:\MouDev\BPASPTemplateNC8V2\bin\Debug\net8.0\BPASPTemplateNC8V2.dll
+C:\MouDev\BPASPTemplateNC8V2\bin\Debug\net8.0\BPASPTemplateNC8V2.pdb
+C:\MouDev\BPASPTemplateNC8V2\obj\Debug\net8.0\BPASPTemplateNC8V2.GeneratedMSBuildEditorConfig.editorconfig
+C:\MouDev\BPASPTemplateNC8V2\obj\Debug\net8.0\BPASPTemplateNC8V2.AssemblyInfoInputs.cache
+C:\MouDev\BPASPTemplateNC8V2\obj\Debug\net8.0\BPASPTemplateNC8V2.AssemblyInfo.cs
+C:\MouDev\BPASPTemplateNC8V2\obj\Debug\net8.0\BPASPTemplateNC8V2.csproj.CoreCompileInputs.cache
+C:\MouDev\BPASPTemplateNC8V2\obj\Debug\net8.0\BPASPTemplateNC8V2.MvcApplicationPartsAssemblyInfo.cache
+C:\MouDev\BPASPTemplateNC8V2\obj\Debug\net8.0\staticwebassets.build.json
+C:\MouDev\BPASPTemplateNC8V2\obj\Debug\net8.0\staticwebassets.development.json
+C:\MouDev\BPASPTemplateNC8V2\obj\Debug\net8.0\staticwebassets\msbuild.BPASPTemplateNC8V2.Microsoft.AspNetCore.StaticWebAssets.props
+C:\MouDev\BPASPTemplateNC8V2\obj\Debug\net8.0\staticwebassets\msbuild.build.BPASPTemplateNC8V2.props
+C:\MouDev\BPASPTemplateNC8V2\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.BPASPTemplateNC8V2.props
+C:\MouDev\BPASPTemplateNC8V2\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.BPASPTemplateNC8V2.props
+C:\MouDev\BPASPTemplateNC8V2\obj\Debug\net8.0\staticwebassets.pack.json
+C:\MouDev\BPASPTemplateNC8V2\obj\Debug\net8.0\scopedcss\Components\Layout\MainLayout.razor.rz.scp.css
+C:\MouDev\BPASPTemplateNC8V2\obj\Debug\net8.0\scopedcss\Components\Layout\NavMenu.razor.rz.scp.css
+C:\MouDev\BPASPTemplateNC8V2\obj\Debug\net8.0\scopedcss\bundle\BPASPTemplateNC8V2.styles.css
+C:\MouDev\BPASPTemplateNC8V2\obj\Debug\net8.0\scopedcss\projectbundle\BPASPTemplateNC8V2.bundle.scp.css
+C:\MouDev\BPASPTemplateNC8V2\obj\Debug\net8.0\BPASPTemplateNC8V2.dll
+C:\MouDev\BPASPTemplateNC8V2\obj\Debug\net8.0\refint\BPASPTemplateNC8V2.dll
+C:\MouDev\BPASPTemplateNC8V2\obj\Debug\net8.0\BPASPTemplateNC8V2.pdb
+C:\MouDev\BPASPTemplateNC8V2\obj\Debug\net8.0\BPASPTemplateNC8V2.genruntimeconfig.cache
+C:\MouDev\BPASPTemplateNC8V2\obj\Debug\net8.0\ref\BPASPTemplateNC8V2.dll
+C:\MouDev\BPASPTemplateNC8V2\obj\Debug\net8.0\BPASPTemplateNC8V2.csproj.AssemblyReference.cache
+C:\MouDev\BPASPTemplateNC8V2\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\MouDev\BPASPTemplateNC8V2\bin\Debug\net8.0\ConnectionManager22.dll
+C:\MouDev\BPASPTemplateNC8V2\bin\Debug\net8.0\System.Data.SqlClient.dll
+C:\MouDev\BPASPTemplateNC8V2\bin\Debug\net8.0\System.Data.OleDb.dll
+C:\MouDev\BPASPTemplateNC8V2\bin\Debug\net8.0\System.Data.Odbc.dll
+C:\MouDev\BPASPTemplateNC8V2\bin\Debug\net8.0\Oracle.ManagedDataAccess.dll
+C:\MouDev\BPASPTemplateNC8V2\obj\Debug\net8.0\BPASPTem.00DAC8DF.Up2Date
+C:\MouDev\BPASPTemplateNC8V2\bin\Debug\net8.0\runtimes\win-arm64\native\sni.dll
+C:\MouDev\BPASPTemplateNC8V2\bin\Debug\net8.0\runtimes\win-x64\native\sni.dll
+C:\MouDev\BPASPTemplateNC8V2\bin\Debug\net8.0\runtimes\win-x86\native\sni.dll
+C:\MouDev\BPASPTemplateNC8V2\bin\Debug\net8.0\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\MouDev\BPASPTemplateNC8V2\bin\Debug\net8.0\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\MouDev\BPASPTemplateNC8V2_Base\BPASPTemplateNC8V2\obj\Debug\net8.0\BPASPTemplateNC8V2.csproj.AssemblyReference.cache
+C:\MouDev\BPASPTemplateNC8V2_Base\BPASPTemplateNC8V2\obj\Debug\net8.0\BPASPTemplateNC8V2.GeneratedMSBuildEditorConfig.editorconfig
+C:\MouDev\BPASPTemplateNC8V2_Base\BPASPTemplateNC8V2\obj\Debug\net8.0\BPASPTemplateNC8V2.AssemblyInfoInputs.cache
+C:\MouDev\BPASPTemplateNC8V2_Base\BPASPTemplateNC8V2\obj\Debug\net8.0\BPASPTemplateNC8V2.AssemblyInfo.cs
+C:\MouDev\BPASPTemplateNC8V2_Base\BPASPTemplateNC8V2\obj\Debug\net8.0\BPASPTemplateNC8V2.csproj.CoreCompileInputs.cache
+C:\MouDev\BPASPTemplateNC8V2_Base\BPASPTemplateNC8V2\obj\Debug\net8.0\BPASPTemplateNC8V2.MvcApplicationPartsAssemblyInfo.cache
+C:\MouDev\BPASPTemplateNC8V2_Base\BPASPTemplateNC8V2\obj\Debug\net8.0\BPASPTemplateNC8V2.dll
+C:\MouDev\BPASPTemplateNC8V2_Base\BPASPTemplateNC8V2\obj\Debug\net8.0\refint\BPASPTemplateNC8V2.dll
+C:\MouDev\BPASPTemplateNC8V2_Base\BPASPTemplateNC8V2\obj\Debug\net8.0\BPASPTemplateNC8V2.pdb
+C:\MouDev\BPASPTemplateNC8V2_Base\BPASPTemplateNC8V2\bin\Debug\net8.0\appsettings.Development.json
+C:\MouDev\BPASPTemplateNC8V2_Base\BPASPTemplateNC8V2\bin\Debug\net8.0\appsettings.json
+C:\MouDev\BPASPTemplateNC8V2_Base\BPASPTemplateNC8V2\bin\Debug\net8.0\BPASPTemplateNC8V2.staticwebassets.runtime.json
+C:\MouDev\BPASPTemplateNC8V2_Base\BPASPTemplateNC8V2\bin\Debug\net8.0\BPASPTemplateNC8V2.exe
+C:\MouDev\BPASPTemplateNC8V2_Base\BPASPTemplateNC8V2\bin\Debug\net8.0\BPASPTemplateNC8V2.deps.json
+C:\MouDev\BPASPTemplateNC8V2_Base\BPASPTemplateNC8V2\bin\Debug\net8.0\BPASPTemplateNC8V2.runtimeconfig.json
+C:\MouDev\BPASPTemplateNC8V2_Base\BPASPTemplateNC8V2\bin\Debug\net8.0\BPASPTemplateNC8V2.dll
+C:\MouDev\BPASPTemplateNC8V2_Base\BPASPTemplateNC8V2\bin\Debug\net8.0\BPASPTemplateNC8V2.pdb
+C:\MouDev\BPASPTemplateNC8V2_Base\BPASPTemplateNC8V2\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\MouDev\BPASPTemplateNC8V2_Base\BPASPTemplateNC8V2\bin\Debug\net8.0\System.Data.SqlClient.dll
+C:\MouDev\BPASPTemplateNC8V2_Base\BPASPTemplateNC8V2\bin\Debug\net8.0\runtimes\win-arm64\native\sni.dll
+C:\MouDev\BPASPTemplateNC8V2_Base\BPASPTemplateNC8V2\bin\Debug\net8.0\runtimes\win-x64\native\sni.dll
+C:\MouDev\BPASPTemplateNC8V2_Base\BPASPTemplateNC8V2\bin\Debug\net8.0\runtimes\win-x86\native\sni.dll
+C:\MouDev\BPASPTemplateNC8V2_Base\BPASPTemplateNC8V2\bin\Debug\net8.0\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\MouDev\BPASPTemplateNC8V2_Base\BPASPTemplateNC8V2\bin\Debug\net8.0\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\MouDev\BPASPTemplateNC8V2_Base\BPASPTemplateNC8V2\bin\Debug\net8.0\ConnectionManager22.dll
+C:\MouDev\BPASPTemplateNC8V2_Base\BPASPTemplateNC8V2\bin\Debug\net8.0\System.Data.OleDb.dll
+C:\MouDev\BPASPTemplateNC8V2_Base\BPASPTemplateNC8V2\bin\Debug\net8.0\System.Data.Odbc.dll
+C:\MouDev\BPASPTemplateNC8V2_Base\BPASPTemplateNC8V2\bin\Debug\net8.0\Oracle.ManagedDataAccess.dll
+C:\MouDev\BPASPTemplateNC8V2_Base\BPASPTemplateNC8V2\obj\Debug\net8.0\staticwebassets.build.json
+C:\MouDev\BPASPTemplateNC8V2_Base\BPASPTemplateNC8V2\obj\Debug\net8.0\staticwebassets.development.json
+C:\MouDev\BPASPTemplateNC8V2_Base\BPASPTemplateNC8V2\obj\Debug\net8.0\staticwebassets\msbuild.BPASPTemplateNC8V2.Microsoft.AspNetCore.StaticWebAssets.props
+C:\MouDev\BPASPTemplateNC8V2_Base\BPASPTemplateNC8V2\obj\Debug\net8.0\staticwebassets\msbuild.build.BPASPTemplateNC8V2.props
+C:\MouDev\BPASPTemplateNC8V2_Base\BPASPTemplateNC8V2\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.BPASPTemplateNC8V2.props
+C:\MouDev\BPASPTemplateNC8V2_Base\BPASPTemplateNC8V2\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.BPASPTemplateNC8V2.props
+C:\MouDev\BPASPTemplateNC8V2_Base\BPASPTemplateNC8V2\obj\Debug\net8.0\staticwebassets.pack.json
+C:\MouDev\BPASPTemplateNC8V2_Base\BPASPTemplateNC8V2\obj\Debug\net8.0\scopedcss\Components\Layout\MainLayout.razor.rz.scp.css
+C:\MouDev\BPASPTemplateNC8V2_Base\BPASPTemplateNC8V2\obj\Debug\net8.0\scopedcss\Components\Layout\NavMenu.razor.rz.scp.css
+C:\MouDev\BPASPTemplateNC8V2_Base\BPASPTemplateNC8V2\obj\Debug\net8.0\scopedcss\bundle\BPASPTemplateNC8V2.styles.css
+C:\MouDev\BPASPTemplateNC8V2_Base\BPASPTemplateNC8V2\obj\Debug\net8.0\scopedcss\projectbundle\BPASPTemplateNC8V2.bundle.scp.css
+C:\MouDev\BPASPTemplateNC8V2_Base\BPASPTemplateNC8V2\obj\Debug\net8.0\BPASPTem.00DAC8DF.Up2Date
+C:\MouDev\BPASPTemplateNC8V2_Base\BPASPTemplateNC8V2\obj\Debug\net8.0\BPASPTemplateNC8V2.genruntimeconfig.cache
+C:\MouDev\BPASPTemplateNC8V2_Base\BPASPTemplateNC8V2\obj\Debug\net8.0\ref\BPASPTemplateNC8V2.dll
+C:\MouDev\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\appsettings.Development.json
+C:\MouDev\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\appsettings.json
+C:\MouDev\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\BPASPTemplateNC8V2.staticwebassets.runtime.json
+C:\MouDev\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\BPASPTemplateNC8V2.exe
+C:\MouDev\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\BPASPTemplateNC8V2.deps.json
+C:\MouDev\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\BPASPTemplateNC8V2.runtimeconfig.json
+C:\MouDev\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\BPASPTemplateNC8V2.dll
+C:\MouDev\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\BPASPTemplateNC8V2.pdb
+C:\MouDev\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\MouDev\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\System.Data.SqlClient.dll
+C:\MouDev\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\runtimes\win-arm64\native\sni.dll
+C:\MouDev\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\runtimes\win-x64\native\sni.dll
+C:\MouDev\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\runtimes\win-x86\native\sni.dll
+C:\MouDev\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\MouDev\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\MouDev\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\ConnectionManager22.dll
+C:\MouDev\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\System.Data.OleDb.dll
+C:\MouDev\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\System.Data.Odbc.dll
+C:\MouDev\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\Oracle.ManagedDataAccess.dll
+C:\MouDev\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\BPASPTemplateNC8V2.csproj.AssemblyReference.cache
+C:\MouDev\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\BPASPTemplateNC8V2.GeneratedMSBuildEditorConfig.editorconfig
+C:\MouDev\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\BPASPTemplateNC8V2.AssemblyInfoInputs.cache
+C:\MouDev\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\BPASPTemplateNC8V2.AssemblyInfo.cs
+C:\MouDev\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\BPASPTemplateNC8V2.csproj.CoreCompileInputs.cache
+C:\MouDev\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\BPASPTemplateNC8V2.MvcApplicationPartsAssemblyInfo.cache
+C:\MouDev\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\staticwebassets.build.json
+C:\MouDev\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\staticwebassets.development.json
+C:\MouDev\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\staticwebassets\msbuild.BPASPTemplateNC8V2.Microsoft.AspNetCore.StaticWebAssets.props
+C:\MouDev\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\staticwebassets\msbuild.build.BPASPTemplateNC8V2.props
+C:\MouDev\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.BPASPTemplateNC8V2.props
+C:\MouDev\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.BPASPTemplateNC8V2.props
+C:\MouDev\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\staticwebassets.pack.json
+C:\MouDev\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\scopedcss\Components\Layout\MainLayout.razor.rz.scp.css
+C:\MouDev\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\scopedcss\Components\Layout\NavMenu.razor.rz.scp.css
+C:\MouDev\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\scopedcss\bundle\BPASPTemplateNC8V2.styles.css
+C:\MouDev\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\scopedcss\projectbundle\BPASPTemplateNC8V2.bundle.scp.css
+C:\MouDev\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\BPASPTem.00DAC8DF.Up2Date
+C:\MouDev\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\BPASPTemplateNC8V2.dll
+C:\MouDev\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\refint\BPASPTemplateNC8V2.dll
+C:\MouDev\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\BPASPTemplateNC8V2.pdb
+C:\MouDev\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\BPASPTemplateNC8V2.genruntimeconfig.cache
+C:\MouDev\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\ref\BPASPTemplateNC8V2.dll
+C:\MouDev\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\Syncfusion.Blazor.dll
+C:\MouDev\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\Syncfusion.ExcelExport.Net.dll
+C:\MouDev\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\Syncfusion.Licensing.dll
+C:\MouDev\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\Syncfusion.PdfExport.Net.dll
+C:\MouDev\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\Syncfusion.Blazor.Themes.dll
+C:\MouDev\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\BPEnCodeDeCodeLib.dll
+C:\MouDev\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\Syncfusion.Compression.Portable.dll
+C:\MouDev\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\Syncfusion.XlsIO.Portable.dll
+C:\MouDev\Sync Service Test\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\BPASPTemplateNC8V2.csproj.AssemblyReference.cache
+C:\MouDev\Sync Service Test\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\BPASPTemplateNC8V2.GeneratedMSBuildEditorConfig.editorconfig
+C:\MouDev\Sync Service Test\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\BPASPTemplateNC8V2.AssemblyInfoInputs.cache
+C:\MouDev\Sync Service Test\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\BPASPTemplateNC8V2.AssemblyInfo.cs
+C:\MouDev\Sync Service Test\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\BPASPTemplateNC8V2.csproj.CoreCompileInputs.cache
+C:\MouDev\Sync Service Test\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\BPASPTemplateNC8V2.MvcApplicationPartsAssemblyInfo.cache
+C:\MouDev\Sync Service Test\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\BPASPTemplateNC8V2.dll
+C:\MouDev\Sync Service Test\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\refint\BPASPTemplateNC8V2.dll
+C:\MouDev\Sync Service Test\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\BPASPTemplateNC8V2.pdb
+C:\MouDev\Sync Service Test\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\appsettings.Development.json
+C:\MouDev\Sync Service Test\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\appsettings.json
+C:\MouDev\Sync Service Test\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\BPASPTemplateNC8V2.staticwebassets.runtime.json
+C:\MouDev\Sync Service Test\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\BPASPTemplateNC8V2.staticwebassets.endpoints.json
+C:\MouDev\Sync Service Test\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\BPASPTemplateNC8V2.exe
+C:\MouDev\Sync Service Test\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\BPASPTemplateNC8V2.deps.json
+C:\MouDev\Sync Service Test\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\BPASPTemplateNC8V2.runtimeconfig.json
+C:\MouDev\Sync Service Test\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\BPASPTemplateNC8V2.dll
+C:\MouDev\Sync Service Test\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\BPASPTemplateNC8V2.pdb
+C:\MouDev\Sync Service Test\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\MouDev\Sync Service Test\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\Syncfusion.Blazor.dll
+C:\MouDev\Sync Service Test\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\Syncfusion.Blazor.Themes.dll
+C:\MouDev\Sync Service Test\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\Syncfusion.Compression.Portable.dll
+C:\MouDev\Sync Service Test\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\Syncfusion.ExcelExport.Net.dll
+C:\MouDev\Sync Service Test\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\Syncfusion.Licensing.dll
+C:\MouDev\Sync Service Test\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\Syncfusion.PdfExport.Net.dll
+C:\MouDev\Sync Service Test\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\Syncfusion.XlsIO.Portable.dll
+C:\MouDev\Sync Service Test\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\System.Data.SqlClient.dll
+C:\MouDev\Sync Service Test\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\runtimes\win-arm64\native\sni.dll
+C:\MouDev\Sync Service Test\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\runtimes\win-x64\native\sni.dll
+C:\MouDev\Sync Service Test\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\runtimes\win-x86\native\sni.dll
+C:\MouDev\Sync Service Test\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\MouDev\Sync Service Test\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\MouDev\Sync Service Test\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\BPEnCodeDeCodeLib.dll
+C:\MouDev\Sync Service Test\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\ConnectionManager22.dll
+C:\MouDev\Sync Service Test\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\System.Data.OleDb.dll
+C:\MouDev\Sync Service Test\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\System.Data.Odbc.dll
+C:\MouDev\Sync Service Test\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\Oracle.ManagedDataAccess.dll
+C:\MouDev\Sync Service Test\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\scopedcss\Components\Layout\MainLayout.razor.rz.scp.css
+C:\MouDev\Sync Service Test\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\scopedcss\Components\Layout\NavMenu.razor.rz.scp.css
+C:\MouDev\Sync Service Test\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\scopedcss\bundle\BPASPTemplateNC8V2.styles.css
+C:\MouDev\Sync Service Test\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\scopedcss\projectbundle\BPASPTemplateNC8V2.bundle.scp.css
+C:\MouDev\Sync Service Test\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\staticwebassets.build.json
+C:\MouDev\Sync Service Test\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\staticwebassets.development.json
+C:\MouDev\Sync Service Test\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\MouDev\Sync Service Test\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\staticwebassets\msbuild.BPASPTemplateNC8V2.Microsoft.AspNetCore.StaticWebAssets.props
+C:\MouDev\Sync Service Test\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\staticwebassets\msbuild.BPASPTemplateNC8V2.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\MouDev\Sync Service Test\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\staticwebassets\msbuild.build.BPASPTemplateNC8V2.props
+C:\MouDev\Sync Service Test\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.BPASPTemplateNC8V2.props
+C:\MouDev\Sync Service Test\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.BPASPTemplateNC8V2.props
+C:\MouDev\Sync Service Test\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\staticwebassets.pack.json
+C:\MouDev\Sync Service Test\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\MouDev\Sync Service Test\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\BPASPTem.00DAC8DF.Up2Date
+C:\MouDev\Sync Service Test\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\BPASPTemplateNC8V2.genruntimeconfig.cache
+C:\MouDev\Sync Service Test\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\ref\BPASPTemplateNC8V2.dll
+E:\SANDBOX\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\appsettings.Development.json
+E:\SANDBOX\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\appsettings.json
+E:\SANDBOX\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\BPASPTemplateNC8V2.staticwebassets.runtime.json
+E:\SANDBOX\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\BPASPTemplateNC8V2.staticwebassets.endpoints.json
+E:\SANDBOX\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\BPASPTemplateNC8V2.exe
+E:\SANDBOX\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\BPASPTemplateNC8V2.deps.json
+E:\SANDBOX\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\BPASPTemplateNC8V2.runtimeconfig.json
+E:\SANDBOX\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\BPASPTemplateNC8V2.dll
+E:\SANDBOX\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\BPASPTemplateNC8V2.pdb
+E:\SANDBOX\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\Newtonsoft.Json.dll
+E:\SANDBOX\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\Syncfusion.Blazor.dll
+E:\SANDBOX\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\Syncfusion.Blazor.Themes.dll
+E:\SANDBOX\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\Syncfusion.Compression.Portable.dll
+E:\SANDBOX\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\Syncfusion.ExcelExport.Net.dll
+E:\SANDBOX\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\Syncfusion.Licensing.dll
+E:\SANDBOX\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\Syncfusion.PdfExport.Net.dll
+E:\SANDBOX\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\Syncfusion.XlsIO.Portable.dll
+E:\SANDBOX\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\System.Data.SqlClient.dll
+E:\SANDBOX\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\runtimes\win-arm64\native\sni.dll
+E:\SANDBOX\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\runtimes\win-x64\native\sni.dll
+E:\SANDBOX\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\runtimes\win-x86\native\sni.dll
+E:\SANDBOX\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+E:\SANDBOX\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+E:\SANDBOX\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\BPEnCodeDeCodeLib.dll
+E:\SANDBOX\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\ConnectionManager22.dll
+E:\SANDBOX\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\System.Data.OleDb.dll
+E:\SANDBOX\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\System.Data.Odbc.dll
+E:\SANDBOX\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\Oracle.ManagedDataAccess.dll
+E:\SANDBOX\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\BPASPTemplateNC8V2.csproj.AssemblyReference.cache
+E:\SANDBOX\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\BPASPTemplateNC8V2.GeneratedMSBuildEditorConfig.editorconfig
+E:\SANDBOX\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\BPASPTemplateNC8V2.AssemblyInfoInputs.cache
+E:\SANDBOX\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\BPASPTemplateNC8V2.AssemblyInfo.cs
+E:\SANDBOX\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\BPASPTemplateNC8V2.csproj.CoreCompileInputs.cache
+E:\SANDBOX\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\BPASPTemplateNC8V2.MvcApplicationPartsAssemblyInfo.cache
+E:\SANDBOX\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\scopedcss\Components\Layout\MainLayout.razor.rz.scp.css
+E:\SANDBOX\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\scopedcss\Components\Layout\NavMenu.razor.rz.scp.css
+E:\SANDBOX\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\scopedcss\bundle\BPASPTemplateNC8V2.styles.css
+E:\SANDBOX\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\scopedcss\projectbundle\BPASPTemplateNC8V2.bundle.scp.css
+E:\SANDBOX\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\staticwebassets.build.json
+E:\SANDBOX\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\staticwebassets.development.json
+E:\SANDBOX\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+E:\SANDBOX\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\staticwebassets\msbuild.BPASPTemplateNC8V2.Microsoft.AspNetCore.StaticWebAssets.props
+E:\SANDBOX\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\staticwebassets\msbuild.BPASPTemplateNC8V2.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+E:\SANDBOX\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\staticwebassets\msbuild.build.BPASPTemplateNC8V2.props
+E:\SANDBOX\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.BPASPTemplateNC8V2.props
+E:\SANDBOX\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.BPASPTemplateNC8V2.props
+E:\SANDBOX\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\staticwebassets.pack.json
+E:\SANDBOX\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+E:\SANDBOX\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\BPASPTem.00DAC8DF.Up2Date
+E:\SANDBOX\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\BPASPTemplateNC8V2.dll
+E:\SANDBOX\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\refint\BPASPTemplateNC8V2.dll
+E:\SANDBOX\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\BPASPTemplateNC8V2.pdb
+E:\SANDBOX\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\BPASPTemplateNC8V2.genruntimeconfig.cache
+E:\SANDBOX\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\ref\BPASPTemplateNC8V2.dll
+C:\Bikash_Dev\Template\BPASPTemplateNC8V2_Syncfusion\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\appsettings.Development.json
+C:\Bikash_Dev\Template\BPASPTemplateNC8V2_Syncfusion\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\appsettings.json
+C:\Bikash_Dev\Template\BPASPTemplateNC8V2_Syncfusion\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\BPASPTemplateNC8V2.staticwebassets.runtime.json
+C:\Bikash_Dev\Template\BPASPTemplateNC8V2_Syncfusion\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\BPASPTemplateNC8V2.staticwebassets.endpoints.json
+C:\Bikash_Dev\Template\BPASPTemplateNC8V2_Syncfusion\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\BPASPTemplateNC8V2.exe
+C:\Bikash_Dev\Template\BPASPTemplateNC8V2_Syncfusion\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\BPASPTemplateNC8V2.deps.json
+C:\Bikash_Dev\Template\BPASPTemplateNC8V2_Syncfusion\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\BPASPTemplateNC8V2.runtimeconfig.json
+C:\Bikash_Dev\Template\BPASPTemplateNC8V2_Syncfusion\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\BPASPTemplateNC8V2.dll
+C:\Bikash_Dev\Template\BPASPTemplateNC8V2_Syncfusion\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\BPASPTemplateNC8V2.pdb
+C:\Bikash_Dev\Template\BPASPTemplateNC8V2_Syncfusion\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Bikash_Dev\Template\BPASPTemplateNC8V2_Syncfusion\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\Syncfusion.Blazor.dll
+C:\Bikash_Dev\Template\BPASPTemplateNC8V2_Syncfusion\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\Syncfusion.Blazor.Themes.dll
+C:\Bikash_Dev\Template\BPASPTemplateNC8V2_Syncfusion\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\Syncfusion.Compression.Portable.dll
+C:\Bikash_Dev\Template\BPASPTemplateNC8V2_Syncfusion\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\Syncfusion.ExcelExport.Net.dll
+C:\Bikash_Dev\Template\BPASPTemplateNC8V2_Syncfusion\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\Syncfusion.Licensing.dll
+C:\Bikash_Dev\Template\BPASPTemplateNC8V2_Syncfusion\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\Syncfusion.PdfExport.Net.dll
+C:\Bikash_Dev\Template\BPASPTemplateNC8V2_Syncfusion\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\Syncfusion.XlsIO.Portable.dll
+C:\Bikash_Dev\Template\BPASPTemplateNC8V2_Syncfusion\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\System.Data.SqlClient.dll
+C:\Bikash_Dev\Template\BPASPTemplateNC8V2_Syncfusion\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\runtimes\win-arm64\native\sni.dll
+C:\Bikash_Dev\Template\BPASPTemplateNC8V2_Syncfusion\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\runtimes\win-x64\native\sni.dll
+C:\Bikash_Dev\Template\BPASPTemplateNC8V2_Syncfusion\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\runtimes\win-x86\native\sni.dll
+C:\Bikash_Dev\Template\BPASPTemplateNC8V2_Syncfusion\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Bikash_Dev\Template\BPASPTemplateNC8V2_Syncfusion\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Bikash_Dev\Template\BPASPTemplateNC8V2_Syncfusion\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\BPEnCodeDeCodeLib.dll
+C:\Bikash_Dev\Template\BPASPTemplateNC8V2_Syncfusion\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\ConnectionManager22.dll
+C:\Bikash_Dev\Template\BPASPTemplateNC8V2_Syncfusion\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\System.Data.OleDb.dll
+C:\Bikash_Dev\Template\BPASPTemplateNC8V2_Syncfusion\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\System.Data.Odbc.dll
+C:\Bikash_Dev\Template\BPASPTemplateNC8V2_Syncfusion\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\Oracle.ManagedDataAccess.dll
+C:\Bikash_Dev\Template\BPASPTemplateNC8V2_Syncfusion\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\BPASPTemplateNC8V2.csproj.AssemblyReference.cache
+C:\Bikash_Dev\Template\BPASPTemplateNC8V2_Syncfusion\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Bikash_Dev\Template\BPASPTemplateNC8V2_Syncfusion\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\BPASPTemplateNC8V2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Bikash_Dev\Template\BPASPTemplateNC8V2_Syncfusion\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\BPASPTemplateNC8V2.AssemblyInfoInputs.cache
+C:\Bikash_Dev\Template\BPASPTemplateNC8V2_Syncfusion\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\BPASPTemplateNC8V2.AssemblyInfo.cs
+C:\Bikash_Dev\Template\BPASPTemplateNC8V2_Syncfusion\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\BPASPTemplateNC8V2.csproj.CoreCompileInputs.cache
+C:\Bikash_Dev\Template\BPASPTemplateNC8V2_Syncfusion\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\BPASPTemplateNC8V2.MvcApplicationPartsAssemblyInfo.cache
+C:\Bikash_Dev\Template\BPASPTemplateNC8V2_Syncfusion\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Bikash_Dev\Template\BPASPTemplateNC8V2_Syncfusion\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Bikash_Dev\Template\BPASPTemplateNC8V2_Syncfusion\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Bikash_Dev\Template\BPASPTemplateNC8V2_Syncfusion\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\scopedcss\Components\Layout\MainLayout.razor.rz.scp.css
+C:\Bikash_Dev\Template\BPASPTemplateNC8V2_Syncfusion\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\scopedcss\Components\Layout\NavMenu.razor.rz.scp.css
+C:\Bikash_Dev\Template\BPASPTemplateNC8V2_Syncfusion\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\scopedcss\bundle\BPASPTemplateNC8V2.styles.css
+C:\Bikash_Dev\Template\BPASPTemplateNC8V2_Syncfusion\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\scopedcss\projectbundle\BPASPTemplateNC8V2.bundle.scp.css
+C:\Bikash_Dev\Template\BPASPTemplateNC8V2_Syncfusion\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\staticwebassets.build.json
+C:\Bikash_Dev\Template\BPASPTemplateNC8V2_Syncfusion\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Bikash_Dev\Template\BPASPTemplateNC8V2_Syncfusion\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\staticwebassets.development.json
+C:\Bikash_Dev\Template\BPASPTemplateNC8V2_Syncfusion\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Bikash_Dev\Template\BPASPTemplateNC8V2_Syncfusion\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\swae.build.ex.cache
+C:\Bikash_Dev\Template\BPASPTemplateNC8V2_Syncfusion\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Bikash_Dev\Template\BPASPTemplateNC8V2_Syncfusion\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\BPASPTem.00DAC8DF.Up2Date
+C:\Bikash_Dev\Template\BPASPTemplateNC8V2_Syncfusion\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\BPASPTemplateNC8V2.dll
+C:\Bikash_Dev\Template\BPASPTemplateNC8V2_Syncfusion\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\refint\BPASPTemplateNC8V2.dll
+C:\Bikash_Dev\Template\BPASPTemplateNC8V2_Syncfusion\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\BPASPTemplateNC8V2.pdb
+C:\Bikash_Dev\Template\BPASPTemplateNC8V2_Syncfusion\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\BPASPTemplateNC8V2.genruntimeconfig.cache
+C:\Bikash_Dev\Template\BPASPTemplateNC8V2_Syncfusion\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\ref\BPASPTemplateNC8V2.dll
+D:\dev\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\appsettings.Development.json
+D:\dev\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\appsettings.json
+D:\dev\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\BPASPTemplateNC8V2.staticwebassets.runtime.json
+D:\dev\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\BPASPTemplateNC8V2.staticwebassets.endpoints.json
+D:\dev\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\BPASPTemplateNC8V2.exe
+D:\dev\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\BPASPTemplateNC8V2.deps.json
+D:\dev\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\BPASPTemplateNC8V2.runtimeconfig.json
+D:\dev\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\BPASPTemplateNC8V2.dll
+D:\dev\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\BPASPTemplateNC8V2.pdb
+D:\dev\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\dev\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\Syncfusion.Blazor.dll
+D:\dev\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\Syncfusion.Blazor.Themes.dll
+D:\dev\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\Syncfusion.Compression.Portable.dll
+D:\dev\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\Syncfusion.ExcelExport.Net.dll
+D:\dev\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\Syncfusion.Licensing.dll
+D:\dev\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\Syncfusion.PdfExport.Net.dll
+D:\dev\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\Syncfusion.XlsIO.Portable.dll
+D:\dev\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\System.Data.SqlClient.dll
+D:\dev\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\runtimes\win-arm64\native\sni.dll
+D:\dev\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\runtimes\win-x64\native\sni.dll
+D:\dev\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\runtimes\win-x86\native\sni.dll
+D:\dev\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+D:\dev\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+D:\dev\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\BPEnCodeDeCodeLib.dll
+D:\dev\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\ConnectionManager22.dll
+D:\dev\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\System.Data.OleDb.dll
+D:\dev\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\System.Data.Odbc.dll
+D:\dev\BPASPTemplateNC8V2_Syncfusion\bin\Debug\net8.0\Oracle.ManagedDataAccess.dll
+D:\dev\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\BPASPTemplateNC8V2.csproj.AssemblyReference.cache
+D:\dev\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\dev\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\BPASPTemplateNC8V2.GeneratedMSBuildEditorConfig.editorconfig
+D:\dev\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\BPASPTemplateNC8V2.AssemblyInfoInputs.cache
+D:\dev\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\BPASPTemplateNC8V2.AssemblyInfo.cs
+D:\dev\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\BPASPTemplateNC8V2.csproj.CoreCompileInputs.cache
+D:\dev\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\BPASPTemplateNC8V2.MvcApplicationPartsAssemblyInfo.cache
+D:\dev\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\dev\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\dev\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\dev\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\scopedcss\Components\Layout\MainLayout.razor.rz.scp.css
+D:\dev\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\scopedcss\Components\Layout\NavMenu.razor.rz.scp.css
+D:\dev\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\scopedcss\bundle\BPASPTemplateNC8V2.styles.css
+D:\dev\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\scopedcss\projectbundle\BPASPTemplateNC8V2.bundle.scp.css
+D:\dev\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\staticwebassets.build.json
+D:\dev\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\dev\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\staticwebassets.development.json
+D:\dev\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\dev\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\dev\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\BPASPTem.00DAC8DF.Up2Date
+D:\dev\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\BPASPTemplateNC8V2.dll
+D:\dev\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\refint\BPASPTemplateNC8V2.dll
+D:\dev\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\BPASPTemplateNC8V2.pdb
+D:\dev\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\BPASPTemplateNC8V2.genruntimeconfig.cache
+D:\dev\BPASPTemplateNC8V2_Syncfusion\obj\Debug\net8.0\ref\BPASPTemplateNC8V2.dll

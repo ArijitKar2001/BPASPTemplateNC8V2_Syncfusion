@@ -1,0 +1,49 @@
+﻿@page "/BasePage"
+@layout MainLayout
+
+<div class="container-fluid mybasecanvas">
+    <div class="row">
+        <div class="col-md-12">
+            <div class="frmbaseContainer02">
+                <div class="frmbaseContainer02-header">
+                    <div class="row">
+                        <div class="col-md-12 text-end">
+                            <asp:Label ID="lblfrmName">Base Page</asp:Label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="frmbaseContainer02-body">
+                    <div class="row">
+                        <div class="col-md-12">
+                            <div class="row">
+                                <div class="col-md-6">   
+                                </div>
+                                <div class="col-sm-6 col-md-6 text-end">
+                                    <SfButton CssClass="e-small e-round e-danger" OnClick="btnClose_Click">X</SfButton>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="target">
+    <SfDialog Target="#target" Width="40%" IsModal="true" @bind-Visible="@IsVisibleDialog">
+        <DialogTemplates>
+            <Header>
+                <div class="@DialogHeaderClass">
+                    @DialogHeader
+                </div>
+            </Header>
+            <Content> @((MarkupString)DialogBody) </Content>
+        </DialogTemplates>
+        <DialogButtons>
+            <DialogButton Content="Yes" hidden="@IsVisibleConfirmationBtn" OnClick="@DeleteData_Click" />
+            <DialogButton Content="@btnMessageOk" OnClick="@CloseDialog" />
+        </DialogButtons>
+    </SfDialog>
+</div>

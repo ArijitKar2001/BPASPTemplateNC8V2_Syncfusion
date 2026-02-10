@@ -1,0 +1,105 @@
+{
+  "Files": [
+    {
+      "Id": "E:\\SANDBOX\\BPASPTemplateNC8V2_Syncfusion\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\BPASPTemplateNC8V2.bundle.scp.css",
+      "PackagePath": "staticwebassets\\BPASPTemplateNC8V2.ksaflg3elq.bundle.scp.css"
+    },
+    {
+      "Id": "E:\\SANDBOX\\BPASPTemplateNC8V2_Syncfusion\\wwwroot\\CustomStyle.css",
+      "PackagePath": "staticwebassets\\CustomStyle.css"
+    },
+    {
+      "Id": "E:\\SANDBOX\\BPASPTemplateNC8V2_Syncfusion\\wwwroot\\OutputRootFile\\DailyExp.xlsx",
+      "PackagePath": "staticwebassets\\OutputRootFile\\DailyExp.xlsx"
+    },
+    {
+      "Id": "E:\\SANDBOX\\BPASPTemplateNC8V2_Syncfusion\\wwwroot\\Picture\\A003.png",
+      "PackagePath": "staticwebassets\\Picture\\A003.png"
+    },
+    {
+      "Id": "E:\\SANDBOX\\BPASPTemplateNC8V2_Syncfusion\\wwwroot\\Picture\\About.png",
+      "PackagePath": "staticwebassets\\Picture\\About.png"
+    },
+    {
+      "Id": "E:\\SANDBOX\\BPASPTemplateNC8V2_Syncfusion\\wwwroot\\Picture\\AdmLogin.png",
+      "PackagePath": "staticwebassets\\Picture\\AdmLogin.png"
+    },
+    {
+      "Id": "E:\\SANDBOX\\BPASPTemplateNC8V2_Syncfusion\\wwwroot\\Picture\\Home.png",
+      "PackagePath": "staticwebassets\\Picture\\Home.png"
+    },
+    {
+      "Id": "E:\\SANDBOX\\BPASPTemplateNC8V2_Syncfusion\\wwwroot\\Picture\\Home2.png",
+      "PackagePath": "staticwebassets\\Picture\\Home2.png"
+    },
+    {
+      "Id": "E:\\SANDBOX\\BPASPTemplateNC8V2_Syncfusion\\wwwroot\\Picture\\LOGO.png",
+      "PackagePath": "staticwebassets\\Picture\\LOGO.png"
+    },
+    {
+      "Id": "E:\\SANDBOX\\BPASPTemplateNC8V2_Syncfusion\\wwwroot\\Picture\\Login1.png",
+      "PackagePath": "staticwebassets\\Picture\\Login1.png"
+    },
+    {
+      "Id": "E:\\SANDBOX\\BPASPTemplateNC8V2_Syncfusion\\wwwroot\\Picture\\MangAccount.png",
+      "PackagePath": "staticwebassets\\Picture\\MangAccount.png"
+    },
+    {
+      "Id": "E:\\SANDBOX\\BPASPTemplateNC8V2_Syncfusion\\wwwroot\\Picture\\UserLogin.png",
+      "PackagePath": "staticwebassets\\Picture\\UserLogin.png"
+    },
+    {
+      "Id": "E:\\SANDBOX\\BPASPTemplateNC8V2_Syncfusion\\wwwroot\\Picture\\appCtlbkg1.png",
+      "PackagePath": "staticwebassets\\Picture\\appCtlbkg1.png"
+    },
+    {
+      "Id": "E:\\SANDBOX\\BPASPTemplateNC8V2_Syncfusion\\wwwroot\\Picture\\appCtlbkg2.png",
+      "PackagePath": "staticwebassets\\Picture\\appCtlbkg2.png"
+    },
+    {
+      "Id": "E:\\SANDBOX\\BPASPTemplateNC8V2_Syncfusion\\wwwroot\\Picture\\login.png",
+      "PackagePath": "staticwebassets\\Picture\\login.png"
+    },
+    {
+      "Id": "E:\\SANDBOX\\BPASPTemplateNC8V2_Syncfusion\\wwwroot\\SF.css",
+      "PackagePath": "staticwebassets\\SF.css"
+    },
+    {
+      "Id": "E:\\SANDBOX\\BPASPTemplateNC8V2_Syncfusion\\wwwroot\\SF.js",
+      "PackagePath": "staticwebassets\\SF.js"
+    },
+    {
+      "Id": "E:\\SANDBOX\\BPASPTemplateNC8V2_Syncfusion\\wwwroot\\app.css",
+      "PackagePath": "staticwebassets\\app.css"
+    },
+    {
+      "Id": "E:\\SANDBOX\\BPASPTemplateNC8V2_Syncfusion\\wwwroot\\bootstrap\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\bootstrap\\bootstrap.min.css"
+    },
+    {
+      "Id": "E:\\SANDBOX\\BPASPTemplateNC8V2_Syncfusion\\wwwroot\\bootstrap\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\bootstrap\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.BPASPTemplateNC8V2.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.BPASPTemplateNC8V2.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.BPASPTemplateNC8V2.props",
+      "PackagePath": "build\\BPASPTemplateNC8V2.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.BPASPTemplateNC8V2.props",
+      "PackagePath": "buildMultiTargeting\\BPASPTemplateNC8V2.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.BPASPTemplateNC8V2.props",
+      "PackagePath": "buildTransitive\\BPASPTemplateNC8V2.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

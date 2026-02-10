@@ -1,0 +1,135 @@
+﻿@page "/EntityFixedVariable"
+@layout MainLayout
+@using BPASPTemplateNC8V2.BO
+@using Syncfusion.Blazor.Buttons
+@using Syncfusion.Blazor.DropDowns
+@using Syncfusion.Blazor.Grids
+@using Syncfusion.Blazor.Inputs
+@using Syncfusion.Blazor.Popups
+
+<div class="container-fluid mybasecanvas">
+    <div class="row">
+        <div class="col-md-12">
+            <div class="frmbaseContainer02">
+                <div class="frmbaseContainer02-header">
+                    <div class="row">
+                        <div class="col-md-12 text-end">
+                            <asp:Label ID="lblfrmName">Entity Fixed Variable</asp:Label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="frmbaseContainer02-body">
+                    <div class="row">
+                        <div class="col-md-12">
+                            <div id="SEARCH" hidden="@SearchTab" class="col-md-12">
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <SfButton CssClass="e-flat" IconCss="e-icons e-plus-icon" IsPrimary="true" Content="Add" @onclick="btnAddEntityFixedVar_Click"></SfButton>
+                                    </div>
+                                    <div class="col-sm-6 col-md-6 text-end">
+                                        <SfButton CssClass="e-small e-round" IsPrimary="true" OnClick="btnClose_Click">X</SfButton>
+                                    </div>
+                                </div>
+                                <hr />
+                                <div class="row">
+                                    <div class="col-md-2 col-sm-2">
+                                        Search By
+                                        <SfComboBox TValue="string" TItem="modEntityType" @bind-Value="@modddlEntityType.EntityType" DataSource="@modddlEntityTypeList">
+                                            <ComboBoxFieldSettings Value="EntityType" Text="EntityType"></ComboBoxFieldSettings>
+                                        </SfComboBox>
+                                    </div>
+                                    <div class="col-md-4 col-sm-4">
+                                        <br />
+                                        <SfButton IsPrimary="true" Content="View" @onclick="btnSearch_Click"></SfButton>
+                                        <SfButton IsPrimary="true" Content="Cancel" @onclick="btnCancelSearch_Click"></SfButton>
+                                    </div>
+                                </div>
+                                @if (modEntityFixedList.Count > 0)
+                                {
+                                    <br />
+                                    <div>
+                                        <SfGrid DataSource="modEntityFixedList" AllowPaging="true" AllowSorting="true" AllowFiltering="true" GridLines="GridLine.Default">
+                                            <GridPageSettings PageSize="5"></GridPageSettings>
+                                            <GridEvents CommandClicked="OnEntityVariable_CommandClick" TValue="modEntityFixedVariable"></GridEvents>
+                                            <GridColumns>
+
+                                                <GridColumn Field=@nameof(modEntityFixed.EntityType) HeaderText="Entity Type" Width="120"></GridColumn>
+                                                <GridColumn Field=@nameof(modEntityFixed.Code) HeaderText="Code" Width="150"></GridColumn>
+                                                <GridColumn Field=@nameof(modEntityFixed.Description) HeaderText="Description" Width="150"></GridColumn>
+                                                <GridColumn Field=@nameof(modEntityFixed.Value) HeaderText="Value" Width="150"></GridColumn>
+                                                <GridColumn HeaderText="Actions" TextAlign="TextAlign.Center" Width="150" AllowFiltering="false">
+                                                    <GridCommandColumns>
+                                                        <GridCommandColumn ButtonOption="@(new CommandButtonOptions() { Content = "Edit", CssClass = "e-link"})"></GridCommandColumn>
+
+                                                        <GridCommandColumn ButtonOption="@(new CommandButtonOptions() { Content = "Delete", CssClass="e-link"})"></GridCommandColumn>
+                                                    </GridCommandColumns>
+                                                </GridColumn>
+                                            </GridColumns>
+                                        </SfGrid>
+                                    </div>
+                                }
+                                <br />
+                            </div>
+
+
+                            <div id="DATA_ENTRY" hidden="@DataEntry" class="col-md-12 container-fluid myMsgBoxStyleContainer">
+                                <div class="row myMsgBoxStyle">
+                                    <div class="myMsgBoxStyle-header">
+                                        <asp:Label CssClass="myMsgBox-header-Text">Update Fixed Variable</asp:Label>
+                                    </div>
+                                    <div class="myMsgBoxStyle-body myMsgBoxStyle-body-black">
+                                        <div class="row text-start">
+                                            <div class="col-md-4 col-sm-4">
+                                                Entity Type
+                                                <SfTextBox @bind-Value="@modEntityFixed.EntityType" Enabled="false"></SfTextBox>
+                                            </div>
+                                            <div class="col-md-4 col-sm-4">
+                                                Code
+                                                <SfTextBox @bind-Value="@modEntityFixed.Code"></SfTextBox>
+                                            </div>
+                                            <div class="col-md-4 col-sm-4">
+                                                Description
+                                                <SfTextBox @bind-Value="@modEntityFixed.Description"></SfTextBox>
+                                            </div>
+                                            <div class="col-md-4 col-sm-4">
+                                                Value
+                                                <SfTextBox @bind-Value="@modEntityFixed.Value"></SfTextBox>
+                                            </div>
+                                            <div class="col-md-4 col-sm-4">
+                                                <br />
+                                                <SfButton IsPrimary="true" Content="Save" @onclick="()=>btnSaveEntityFixedData_Click()"></SfButton>
+                                                <SfButton IsPrimary="true" Content="Cancel" @onclick="()=>btnCancelEntityFixedData_Click()"></SfButton>
+                                            </div>
+                                        </div>
+                                        <br />
+                                    </div>
+                                    <div class="red-forecolor">
+                                        @ErrorMessage
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="target">
+    <SfDialog Target="#target" Width="40%" IsModal="true" @bind-Visible="@IsVisibleDialog">
+        <DialogTemplates>
+            <Header>
+                <div class="@DialogHeaderClass">
+                    @DialogHeader
+                </div>
+            </Header>
+            <Content> @DialogBody </Content>
+        </DialogTemplates>
+        <DialogButtons>
+            <DialogButton Content="Yes" hidden="@IsVisibleConfirmationBtn" OnClick="@DeleteData_Click" />
+            <DialogButton Content="@btnMessageOk" OnClick="@CloseDialog" />
+        </DialogButtons>
+    </SfDialog>
+</div>

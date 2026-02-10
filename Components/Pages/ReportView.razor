@@ -1,0 +1,74 @@
+﻿@page "/ReportView"
+@using Syncfusion.Blazor.Calendars
+@layout MainLayout
+
+<div class="container-fluid mybasecanvas">
+    <div class="row">
+        <div class="col-md-12">
+            <div class="frmbaseContainer02">
+                <div class="frmbaseContainer02-header">
+                    <div class="row">
+                        <div class="col-md-12 text-end">
+                            <asp:Label ID="lblfrmName">Report And Views</asp:Label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="frmbaseContainer02-body">
+                    <div class="row">
+                        <div id="CONTROL_PANEL" class="col-md-12 text-end">
+                            <SfButton CssClass="e-small e-round" IsPrimary="true" OnClick="btnClose_Click">X</SfButton>
+                        </div>
+                    </div>
+                    <div class="frmContent">
+                        <div class="col-md-12">
+                            <div class="row">
+                                <div class="col-md-2 col-sm-2">
+                                    From Date
+                                    <SfDatePicker TValue="DateTime?" @bind-Value="@excelInput.fromDate"></SfDatePicker>
+                                </div>
+                                <div class="col-md-2 col-sm-2">
+                                    To Date
+                                    <SfDatePicker TValue="DateTime?" @bind-Value="@excelInput.toDate"></SfDatePicker>
+                                </div>
+                                <div class="col-md-2">
+                                    <br />
+                                    <SfButton IsPrimary="true" OnClick="btnDownloadExcel_Click">Download</SfButton>
+                                    (directly)
+                                </div>
+                                <div class="col-md-2">
+                                    <br />
+                                    <SfButton IsPrimary="true" OnClick="btnDownloadExcelWWWroot_Click">Download</SfButton>
+                                    (wwwroot folder)
+                                </div>
+                                <div class="col-md-2">
+                                    <br />
+                                    <SfButton IsPrimary="true" OnClick="btnDownloadExcelProjectFolder_Click">Download</SfButton>
+                                    (project folder)
+                                </div>
+                            </div>
+                            <br />
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="target">
+    <SfDialog Target="#target" Width="40%" IsModal="true" @bind-Visible="@IsVisibleDialog">
+        <DialogTemplates>
+            <Header>
+                <div class="@DialogHeaderClass">
+                    @DialogHeader
+                </div>
+            </Header>
+            <Content> @DialogBody </Content>
+        </DialogTemplates>
+        <DialogButtons>
+            <DialogButton Content="Yes" hidden="@IsVisibleConfirmationBtn" OnClick="@DeleteData_Click" />
+            <DialogButton Content="@btnMessageOk" OnClick="@CloseDialog" />
+        </DialogButtons>
+    </SfDialog>
+</div>

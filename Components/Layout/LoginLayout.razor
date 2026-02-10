@@ -1,0 +1,34 @@
+﻿@inherits LayoutComponentBase
+@* <h3>LoginLayout</h3> *@
+
+<div class="page">
+    <div class="fixedheader">
+        <img style="height: 50px; width: 50px; margin-left:30px;" src="Picture/LOGO.png" alt="Logo">
+        &nbsp;&nbsp;
+        <div style="color:white;">@myGlobal.TitleText()</div>
+    </div>    
+    <main>
+@*         <div class="top-row px-4">
+            <a href="https://learn.microsoft.com/aspnet/core/" target="_blank">About</a>
+        </div> *@
+
+        <article class="content px-4">
+            @Body
+        </article>
+    </main>
+</div>
+
+<div id="updatefooterbase" class="fixedfooter">
+    <p id="pCenterText">
+        @myGlobal.FooterText()
+        &nbsp;
+        Copyright © 2022 BHS Infotech.
+        <br />
+        This site best viewed with Microsoft EDGE or Google Chrome.  This site is an application client. If you have any pop up blocking option on you can deactivate for this site. If you are facing any technical problem to view this site, feel free to mail to our
+        <a href="mailto: BHSAdmin@bhsinfotech.com" target="_blank" style="font-weight: bold; font-size: 8pt; color: #0000FF; font-family: Verdana, Arial; text-decoration: none">tech support team. </a>&nbsp;
+    </p>
+</div>
+
+@code {
+
+}

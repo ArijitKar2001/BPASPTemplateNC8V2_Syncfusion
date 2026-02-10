@@ -1,0 +1,15 @@
+﻿@inject myGlobal MyGlobalInstance
+
+<div class="fixedheader" style="color:white;">
+    <div class="menu-btn" style="padding: 5px; font-size: 20pt; color:white;">
+        <span @onclick="btnMenu">&#9776;</span>
+    </div>
+    <div style="color: white;">@myGlobal.TitleText()</div>
+    <div class="text-light">&nbsp; | &nbsp;</div>
+    <div class="text-light">User : @MyGlobalInstance.CUR_USER_ID</div>
+    <div class="text-light">&nbsp; | &nbsp;</div>
+    <div class="text-light">SITEID : @MyGlobalInstance.CUR_SITEID</div>
+</div>
+
+
+

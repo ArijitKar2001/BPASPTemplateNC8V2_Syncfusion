@@ -1,0 +1,111 @@
+﻿@page "/AppControl"
+@using Syncfusion.Blazor.Buttons
+@using Syncfusion.Blazor.Navigations
+@using Syncfusion.Blazor.Popups
+@layout MainLayout
+
+<div class="container-fluid mybasecanvas">
+    <div class="row">
+        <div class="col-md-12">
+            <div class="frmbaseContainer02">
+                <div class="frmbaseContainer03-header">
+                    <div class="row">
+                        <div class="col-md-12 text-end">
+                            Application Control Panel
+                        </div>
+                    </div>
+                </div>
+
+                <div class="frmbaseContainer02-body" style="margin: 0px 20px 0px 50px;">
+                    @* <div class="row"> *@
+                        <div class="col-md-12">
+                            <div class="col-md-12 text-end">
+                                <SfButton CssClass="e-small e-round" IsPrimary="true" OnClick="btnClose_Click">X</SfButton>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-3" style="border-left:1px solid #9E9E9E">
+                                    <div class="blue-forecolor bold px-5" style="font-size:14pt;">
+                                        <SfIcon Name="IconName.ConditionalFormatting" Size="IconSize.Large"></SfIcon>
+                                        &nbsp;
+                                        Transaction
+                                    </div>
+
+                                    <SfTreeView CssClass="main-treeview" ExpandOn="@Expand" TValue="TreeData">
+                                        <TreeViewEvents TValue="TreeData" NodeSelected="OnNodeSelected_Click"></TreeViewEvents>
+                                        <TreeViewFieldsSettings Id="NodeId" Text="NodeText" IconCss="IconCss" DataSource="tranTreeData" HasChildren="HasChild" ParentID="Pid">
+                                        </TreeViewFieldsSettings>
+                                    </SfTreeView>
+                                </div>
+
+                                <div class="col-md-3" style="border-left:1px solid #9E9E9E">
+                                    <div class="blue-forecolor bold px-5" style="font-size:14pt;">
+                                        <SfIcon Name="IconName.PageColumn" Size="IconSize.Large"></SfIcon>
+                                        &nbsp;
+                                        Report/Views
+                                    </div>
+
+                                    <SfTreeView CssClass="main-treeview" ExpandOn="@Expand" TValue="TreeData">
+                                        <TreeViewEvents TValue="TreeData" NodeSelected="OnNodeSelected_Click"></TreeViewEvents>
+                                        <TreeViewFieldsSettings Id="NodeId" Text="NodeText" IconCss="IconCss" DataSource="reportTreeData" HasChildren="HasChild" ParentID="Pid">
+                                        </TreeViewFieldsSettings>
+                                    </SfTreeView>
+                                </div>
+
+                                <div class="col-md-3" style="border-left:1px solid #9E9E9E">
+                                    <div class="blue-forecolor bold px-5" style="font-size:14pt;">
+                                        <SfIcon Name="IconName.Settings" Size="IconSize.Large"></SfIcon>
+                                        &nbsp;
+                                        Sytem
+                                    </div>
+
+                                    <SfTreeView CssClass="main-treeview" ExpandOn="@Expand" TValue="TreeData">
+                                        <TreeViewEvents TValue="TreeData" NodeSelected="OnNodeSelected_Click"></TreeViewEvents>
+                                        <TreeViewFieldsSettings Id="NodeId" Text="NodeText" IconCss="IconCss" DataSource="sytemTreeData" HasChildren="HasChild" ParentID="Pid">
+                                        </TreeViewFieldsSettings>
+                                    </SfTreeView>
+                                </div>
+
+                                <div class="col-md-3" style="border-left:1px solid #9E9E9E">
+                                    <div class="blue-forecolor bold px-5" style="font-size:14pt;">
+                                        <SfIcon Name="IconName.Import" Size="IconSize.Large"></SfIcon>
+                                        &nbsp;
+                                        Exit
+                                    </div>
+
+                                    <SfTreeView CssClass="main-treeview" ExpandOn="@Expand" TValue="TreeData">
+                                        <TreeViewEvents TValue="TreeData" NodeSelected="OnNodeSelected_Click"></TreeViewEvents>
+                                        <TreeViewFieldsSettings Id="NodeId" Text="NodeText" IconCss="IconCss" DataSource="exitTreeData" HasChildren="HasChild" ParentID="Pid">
+                                        </TreeViewFieldsSettings>
+                                    </SfTreeView>
+                                </div>
+                            </div>
+                        </div>
+                    @* </div> *@
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="target">
+    <SfDialog Target="#target" Width="250px" IsModal="true" @bind-Visible="@IsVisibleDialog">
+        <DialogTemplates>
+            <Header>
+                <div class="@DialogHeaderClass">
+                    @DialogHeader
+                </div>
+            </Header>
+            <Content> @DialogBody </Content>
+        </DialogTemplates>
+        <DialogButtons>
+            <DialogButton Content="Yes" hidden="@IsVisibleConfirmationBtn" OnClick="@CloseDialog" />
+            <DialogButton Content="OK" OnClick="@CloseDialog" />
+        </DialogButtons>
+    </SfDialog>
+</div>
+
+<style>
+    .e-setting-icon::before {
+        content: '\e679';
+    }
+</style>

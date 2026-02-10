@@ -1,0 +1,150 @@
+﻿@page "/DayliExpensePage"
+@using BPASPTemplateNC8V2.BO
+@using Syncfusion.Blazor.Buttons
+@using Syncfusion.Blazor.Calendars
+@using Syncfusion.Blazor.DropDowns
+@using Syncfusion.Blazor.Grids
+@using Syncfusion.Blazor.Inputs
+@using Syncfusion.Blazor.Popups
+@layout MainLayout
+
+<div class="container-fluid mybasecanvas">
+    <div class="row">
+        <div class="col-md-12">
+            <div class="frmbaseContainer02">
+                <div class="frmbaseContainer02-header">
+                    <div class="row">
+                        <div class="col-md-12 text-end">                          
+                            Daily Expense
+                        </div>
+                    </div>
+                </div>
+
+                <div class="frmbaseContainer02-body">
+                    <div class="row">
+                        <div id="CONTROL_PANEL" class="col-md-12">
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <SfButton CssClass="e-flat" IconCss="e-icons e-plus-icon" IsPrimary="true" Content="Add " @onclick="@(e =>DivClick("DataEntry"))"></SfButton>
+                                    <SfButton CssClass="e-flat" IconCss="e-icons e-edit-icon" IsPrimary="true" Content="Edit" @onclick="@(e =>DivClick("SearchTab"))"></SfButton>
+                                </div>
+                                <div class="col-sm-6 col-md-6 text-end">
+                                    <SfButton CssClass="e-small e-round" IsPrimary="true" OnClick="btnClose_Click">X</SfButton>
+                                </div>
+                            </div>
+                            <hr />
+                        </div>
+                    </div>
+                    <div class="frmContent">
+                        <div id="DATA_ENTRY" hidden="@DataEntry" class="col-md-12">
+                            <div class="row">
+                                <div class="col-md-2 col-sm-2">
+                                    Expense ID
+                                    <SfTextBox @bind-Value="@modDailyExp.expId"></SfTextBox>
+                                </div>
+                                <div class="col-md-2 col-sm-2">
+                                    User Account
+                                    <SfComboBox TValue="string" TItem="modUserAccount" @bind-Value="@modDailyExp.userAc" DataSource="@ddluserAccList">
+                                        <ComboBoxFieldSettings Value="UserAccount" Text="CodeDescription"></ComboBoxFieldSettings>
+                                    </SfComboBox>
+                                </div>
+                                <div class="col-md-2 col-sm-2">
+                                    Account Code
+                                    <SfComboBox TValue="string" TItem="modAccountCode" @bind-Value="@modDailyExp.actCode" DataSource="@ddlAccCodeList">
+                                        <ComboBoxFieldSettings Value="ActCode" Text="CodeDescription"></ComboBoxFieldSettings>
+                                    </SfComboBox>
+                                </div>
+                                <div class="col-md-2 col-sm-2">
+                                    PayBy
+                                    <SfTextBox @bind-Value="@modDailyExp.payBy"></SfTextBox>
+                                </div>
+                                <div class="col-md-2 col-sm-2">
+                                    Amount
+                                    <SfTextBox @bind-Value="@modDailyExp.amount"></SfTextBox>
+                                </div>
+                                <div class="col-md-2 col-sm-2">
+                                    Entry Date
+                                    <SfDatePicker TValue="DateTime?" @bind-Value="@modDailyExp.EntryDate"></SfDatePicker>
+                                    @* <SfTextBox @bind-Value="@modDailyExp.EntryDate"></SfTextBox> *@
+                                </div>
+                                <div class="col-md-4 col-sm-4">
+                                    Remarks
+                                    <SfTextBox @bind-Value="@modDailyExp.remarks"></SfTextBox>
+                                </div>
+                                <div class="col-md-4 col-sm-4">
+                                    <br />
+                                    <SfButton IsPrimary="true" Content="@btnSaveDailyExp" @onclick="()=>btnSaveDailyExp_Click()"></SfButton>
+                                    <SfButton IsPrimary="true" Content="@btnCancelDailyExp" @onclick="()=>btnCancelDailyExp_Click()"></SfButton>
+                                    <SfButton IsPrimary="true" Content="Delete" hidden="@hideDeleteDailyExp" @onclick="@(e =>ShowDialog("Do you want to delete this data???", "DELETE"))"></SfButton>
+                                </div>
+                            </div>
+                            <br />
+                        </div>
+
+                        <div id="SEARCH" hidden="@SearchTab" class="col-md-12">
+                            <div class="row">
+                                <div class="col-md-2 col-sm-2">
+                                    Search By
+                                    <SfComboBox TValue="string" TItem="string" @bind-Value="@modSearch.SearchByValue" DataSource="@ddlsearchList">
+                                        @* <ComboBoxFieldSettings Value="ddlSearchByValue" Text="ddlSearchByValue"></ComboBoxFieldSettings> *@
+                                    </SfComboBox>
+                                </div>
+                                <div class="col-md-2 col-sm-2">
+                                    Search Value
+                                    <SfTextBox @bind-Value="@modSearch.Value"></SfTextBox>
+                                </div>
+                                <div class="col-md-4 col-sm-4">
+                                    <br />
+                                    <SfButton IsPrimary="true" Content="View" @onclick="btnSearch_Click"></SfButton>
+                                    <SfButton IsPrimary="true" Content="Cancel" @onclick="btnCancelSearch_Click"></SfButton>
+                                </div>
+                            </div>
+                            @if (modDailyExpList.Count > 0)
+                            {
+                                <br />
+                                <div>
+                                    <SfGrid DataSource="modDailyExpList" AllowPaging="true" AllowSorting="true" AllowFiltering="true" GridLines="GridLine.Default">
+                                        <GridPageSettings PageSize="5"></GridPageSettings>
+                                        <GridEvents CommandClicked="OnEmployee_CommandClick" TValue="modUpdateDailyExp"></GridEvents>
+                                        <GridColumns>
+
+                                            <GridColumn Field=@nameof(modDailyExp.expId) HeaderText="Id" TextAlign="TextAlign.Right" Width="120"></GridColumn>
+                                            <GridColumn Field=@nameof(modDailyExp.userAc) HeaderText="User Account" Width="150"></GridColumn>
+                                            <GridColumn Field=@nameof(modDailyExp.actCode) HeaderText="Account Code" Width="150"></GridColumn>
+                                            <GridColumn Field=@nameof(modDailyExp.payBy) HeaderText="Pay By" Width="150"></GridColumn>
+                                            <GridColumn Field=@nameof(modDailyExp.amount) HeaderText="Amount" Width="150"></GridColumn>
+                                            <GridColumn HeaderText="Actions" TextAlign="TextAlign.Center" Width="150" AllowFiltering="false">
+                                                <GridCommandColumns>
+                                                    <GridCommandColumn ButtonOption="@(new CommandButtonOptions() { Content = "Edit", CssClass="e-link"})"></GridCommandColumn>
+                                                    <GridCommandColumn ButtonOption="@(new CommandButtonOptions() { Content = "Delete", CssClass="e-link"})"></GridCommandColumn>
+                                                </GridCommandColumns>
+                                            </GridColumn>
+                                        </GridColumns>
+                                    </SfGrid>
+                                </div>
+                            }
+                            <br />
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="target">
+    <SfDialog Target="#target" Width="40%" IsModal="true" @bind-Visible="@IsVisibleDialog">
+        <DialogTemplates>
+            <Header>
+                <div class="@DialogHeaderClass">
+                    @DialogHeader
+                </div>
+            </Header>
+            <Content> @DialogBody </Content>
+        </DialogTemplates>
+        <DialogButtons>
+            <DialogButton Content="Yes" hidden="@IsVisibleConfirmationBtn" OnClick="@DeleteData_Click" />
+            <DialogButton Content="@btnMessageOk" OnClick="@CloseDialog" />
+        </DialogButtons>
+    </SfDialog>
+</div>
